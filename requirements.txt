@@ -1,0 +1,25 @@
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# LLM / AI
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-core>=0.1.0
+openai>=1.0.0
+
+# Data sources
+wikipedia>=1.4.0
+yfinance>=0.2.35
+
+# Sentiment analysis
+textblob>=0.17.1
+
+# Optional: better logging
+colorama>=0.4.6
+
+# GUI
+customtkinter>=5.2.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
